@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan | MT Construct</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-wrapper">
+                <div class="logo-badge">
+                    <img src="MUJ-transparent.png" alt="Logo PT. Multitech Utama Jaya">
+                </div>
+                <div class="logo-text">
+                    <div class="logo-main">MT CONSTRUCT<span>.</span></div>
+                    <div class="logo-sub">by Multitech Utama Jaya</div>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">Tentang Kami</a></li>
+                <li><a href="services.html" class="active">Layanan</a></li>
+                <li><a href="index.html#workflow">Tahapan Kerja</a></li>
+                <li><a href="MUJ.pdf" target="_blank" rel="noopener noreferrer">Company Profile</a></li>
+                <li><a href="#footer" class="btn-nav">Contact Us</a></li>
+            </ul>
+            <button class="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- MINI HERO -->
+    <section class="mini-hero">
+        <div class="container">
+            <h1>Layanan Kami</h1>
+            <p>Solusi Terintegrasi: Civil, Mechanical, Electrical & Plumbing</p>
+        </div>
+    </section>
+
+    <!-- DETAIL SERVICES -->
+     <section class="section">
+        <div class="container">
+            <div class="services-detail-grid">
+                <!-- Civil -->
+                <div class="service-detail-card reveal">
+                    <i class="fas fa-building"></i>
+                    <h2>Civil</h2>
+                    <ul>
+                        <li>Renovation House/Warehouse</li>
+                        <li>Fit Out Office</li>
+                        <li>Infrastructure</li>
+                    </ul>
+                </div>
+                <!-- Electrical -->
+                <div class="service-detail-card reveal">
+                    <i class="fas fa-bolt"></i>
+                    <h2>Electrical System</h2>
+                    <ul>
+                        <li>HVAC System</li>
+                        <li>Panel Builder</li>
+                        <li>Power Supply Integration</li>
+                    </ul>
+                </div>
+                <!-- Mechanical -->
+                <div class="service-detail-card reveal">
+                    <i class="fas fa-tools"></i>
+                    <h2>Mechanical & Electrical</h2>
+                    <ul>
+                        <li>Special Lighting</li>
+                        <li>Indoor & Outdoor</li>
+                        <li>Cabling</li>
+                    </ul>
+                </div>
+                <!-- Plumbing -->
+                <div class="service-detail-card reveal">
+                    <i class="fas fa-faucet"></i>
+                    <h2>Plumbing System</h2>
+                    <ul>
+                        <li>Wastewater Treatment</li>
+                        <li>Clean Water Pipeline</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACT US -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-contact">
+                    <h3>Kontak Informasi</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Mediterania Regency Cikunir Blok C104-105, Jakamulya, Bekasi Selatan, Kota Bekasi.</p>
+                    <p><i class="fas fa-phone"></i> +62 813-8713-5358 / +62 813-8032-2095</p>
+                    <p><i class="fas fa-envelope"></i> engineering.design@multitechutamajaya.com</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-form">
+                    <form>
+                        <input type="text" name="name" placeholder="Nama Lengkap" required>
+                        <input type="email" name="email" placeholder="Email Perusahaan" required>
+                        <textarea name="message" placeholder="Detail Kebutuhan Proyek" rows="4" required></textarea>
+                        <button type="submit" class="btn-primary">Kirim Permintaan</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2026</span> PT. Multitech Utama Jaya. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
